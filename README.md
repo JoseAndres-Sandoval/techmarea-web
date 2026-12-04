@@ -12,7 +12,10 @@ Sitio web en producción de **TechMarea**, un local de accesorios para celular y
 - **Seguimiento de reparaciones:** el cliente consulta el estado de su equipo con el número de orden.
 - **Cotizador y pedido de presupuesto** para el servicio técnico.
 - **Registro e inicio de sesión** de clientes.
-- **Panel de administración** para gestionar el sitio.
+- **Panel de administración** con login, que permite:
+  - Cargar órdenes de reparación y actualizar su estado (al marcarla como entregada arranca la garantía de 30 días).
+  - Ver las ventas online, que se registran solas cuando Mercado Pago aprueba el pago.
+  - Controlar el stock: las ventas online lo descuentan automáticamente y los productos sin stock se ocultan de la tienda.
 - **SEO:** sitemap, robots.txt y verificación en Google Search Console.
 - Páginas de envíos, cambios y devoluciones, y botón de arrepentimiento.
 
