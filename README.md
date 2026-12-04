@@ -53,4 +53,4 @@ firebase emulators:start
 
 ## 👤 Autor
 
-**José Sandoval** — [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-andres-sandoval-598032227) · jose.sandovalalmazan@gmail.com
+**José Sandoval** — [LinkedIn](https://www.linkedin.com/in/josesandoval-dev) · jose.sandovalalmazan@gmail.com
